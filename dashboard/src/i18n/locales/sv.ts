@@ -99,12 +99,14 @@ export const sv: Messages = {
   },
   download: {
     eyebrow: 'Ladda ner',
-    title: 'Hämta Trackwise till telefonen.',
-    description:
-      'Trackwise är gratis på Android. Hämta det på Google Play. Efter installationen lägger du till Trackwise Daily eller Trackwise Workout från hemskärmens widgetväljare. iOS kommer senare.',
+    title: 'Hämta Trackwise',
+    description: 'Skanna för att ladda ner Trackwise på Android.',
+    detail:
+      'Gratis på Google Play. Efter installationen lägger du till Trackwise Daily eller Trackwise Workout från hemskärmens widgetväljare. iOS kommer senare.',
     comingSoon: 'Kommer snart',
-    qrPlaceholder: 'QR-platshållare',
-    qrHint: 'Använd Google Play-knappen för att installera. En skanna-för-att-ladda-ner-QR kan läggas till senare.',
+    qrTitle: 'Din dag på Android',
+    qrHint: 'Matlogg, träning, mål och hemskärmswidgetar — gratis på Google Play.',
+    qrLabel: 'Skanna för att ladda ner',
   },
   footer: {
     blurb:

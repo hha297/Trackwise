@@ -104,9 +104,11 @@ export type Messages = {
     eyebrow: string;
     title: string;
     description: string;
+    detail: string;
     comingSoon: string;
-    qrPlaceholder: string;
+    qrTitle: string;
     qrHint: string;
+    qrLabel: string;
   };
   footer: {
     blurb: string;

@@ -158,6 +158,22 @@ input:disabled {
   margin-inline: auto;
 }
 
+/* Mobile-only: keep gutters even and clip accidental horizontal overflow. */
+@media (max-width: 1023px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  .container-site {
+    width: min(1280px, calc(100% - 2rem));
+  }
+
+  .container-narrow {
+    width: min(760px, calc(100% - 2rem));
+  }
+}
+
 .hairline {
   border: 1px solid var(--hairline);
 }
