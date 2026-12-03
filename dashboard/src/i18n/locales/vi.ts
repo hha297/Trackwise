@@ -97,12 +97,14 @@ export const vi: Messages = {
   },
   download: {
     eyebrow: 'Tải xuống',
-    title: 'Cài Trackwise trên điện thoại.',
-    description:
-      'Trackwise miễn phí trên Android. Tải trên Google Play. Sau khi cài, thêm widget Trackwise Daily hoặc Trackwise Workout từ bộ chọn widget màn hình chính. iOS sẽ có sau.',
+    title: 'Tải Trackwise',
+    description: 'Quét mã để tải Trackwise trên Android.',
+    detail:
+      'Miễn phí trên Google Play. Sau khi cài, thêm widget Trackwise Daily hoặc Trackwise Workout từ bộ chọn widget màn hình chính. iOS sẽ có sau.',
     comingSoon: 'Sắp ra mắt',
-    qrPlaceholder: 'Chỗ QR',
-    qrHint: 'Dùng nút Google Play để cài. Mã QR quét-để-tải có thể thêm sau.',
+    qrTitle: 'Cả ngày trên Android',
+    qrHint: 'Nhật ký ăn, tập luyện, mục tiêu và widget màn hình chính — miễn phí trên Google Play.',
+    qrLabel: 'Quét để tải',
   },
   footer: {
     blurb:

@@ -1,9 +1,7 @@
 'use client';
 
-import { QrCode } from 'lucide-react';
-
+import { PlayStoreQr } from '@/components/store/play-store-qr';
 import { StoreBadges } from '@/components/store/store-badges';
-import { siteConfig } from '@/config/site';
 import { useMessages } from '@/i18n/locale-provider';
 
 export function DownloadSection() {
@@ -12,7 +10,7 @@ export function DownloadSection() {
   return (
     <section
       id="download"
-      className="section-pad scroll-mt-24 border-b border-hairline bg-[#141414] text-white"
+      className="section-pad scroll-mt-24 border-b border-hairline bg-[#0D110D] text-white"
       aria-labelledby="download-heading"
     >
       <div className="container-site grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
@@ -29,20 +27,19 @@ export function DownloadSection() {
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/70">
             {t.download.description}
           </p>
+          <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/50">{t.download.detail}</p>
           <StoreBadges className="mt-8" size="lg" variant="onDark" />
         </div>
 
-        <div className="rounded-[24px] border border-white/10 bg-white/5 p-8 text-center">
-          <div className="mx-auto flex size-40 items-center justify-center rounded-[20px] border border-dashed border-white/25 bg-white/5">
-            <div className="text-center">
-              <QrCode className="mx-auto size-12 text-white/50" aria-hidden />
-              <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-white/45">
-                {t.download.qrPlaceholder}
-              </p>
-            </div>
+        <div className="rounded-[24px] border border-white/10 bg-white/5 px-5 py-6 text-center sm:px-6 sm:py-7">
+          <p className="font-display text-lg font-semibold tracking-tight text-white sm:text-xl">
+            {t.download.qrTitle}
+          </p>
+          <div className="mt-5 flex justify-center">
+            <PlayStoreQr label={t.download.qrLabel} className="max-w-[13.5rem] sm:max-w-[16.5rem]" />
           </div>
-          <p className="mt-4 text-sm text-white/60">
-            {t.download.qrHint} ({siteConfig.domain})
+          <p className="mx-auto mt-5 max-w-[18rem] text-sm leading-relaxed text-white/60 sm:max-w-[20rem]">
+            {t.download.qrHint}
           </p>
         </div>
       </div>

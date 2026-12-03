@@ -99,12 +99,14 @@ export const en: Messages = {
   },
   download: {
     eyebrow: 'Download',
-    title: 'Get Trackwise on your phone.',
-    description:
-      'Trackwise is free on Android. Get it on Google Play. After install, add Trackwise Daily or Trackwise Workout from the home-screen widget picker. iOS will follow later.',
+    title: 'Get Trackwise',
+    description: 'Scan to download Trackwise on Android.',
+    detail:
+      'Free on Google Play. After install, add Trackwise Daily or Trackwise Workout from the home-screen widget picker. iOS will follow later.',
     comingSoon: 'Coming soon',
-    qrPlaceholder: 'QR placeholder',
-    qrHint: 'Use the Google Play badge to install. A scan-to-download QR can be added here later.',
+    qrTitle: 'Your day, on Android',
+    qrHint: 'Food logging, workouts, goals, and home-screen widgets — free on Google Play.',
+    qrLabel: 'Scan to download',
   },
   footer: {
     blurb:

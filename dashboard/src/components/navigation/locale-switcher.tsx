@@ -8,7 +8,13 @@ import { LOCALE_LABELS, SUPPORTED_LOCALES, type Locale } from '@/i18n';
 import { useLocale, useMessages } from '@/i18n/locale-provider';
 import { cn } from '@/lib/utils';
 
-export function LocaleSwitcher() {
+type LocaleSwitcherProps = {
+  className?: string;
+  /** Stretch the trigger to the parent width (mobile menu). */
+  fullWidth?: boolean;
+};
+
+export function LocaleSwitcher({ className, fullWidth = false }: LocaleSwitcherProps) {
   const { locale, setLocale } = useLocale();
   const t = useMessages();
   const [open, setOpen] = useState(false);
@@ -39,7 +45,10 @@ export function LocaleSwitcher() {
   }
 
   return (
-    <div ref={rootRef} className="relative inline-flex">
+    <div
+      ref={rootRef}
+      className={cn('relative inline-flex shrink-0', fullWidth && 'w-full', className)}
+    >
       <button
         type="button"
         aria-label={t.language.label}
@@ -48,9 +57,10 @@ export function LocaleSwitcher() {
         aria-controls={listId}
         onClick={() => setOpen((value) => !value)}
         className={cn(
-          'inline-flex h-10 min-w-[10.75rem] items-center gap-2.5 rounded-full border border-hairline bg-card pl-2.5 pr-3.5 text-sm font-semibold text-ink transition',
+          'inline-flex h-10 items-center gap-2.5 rounded-full border border-hairline bg-card pl-2.5 pr-3.5 text-sm font-semibold text-ink transition',
           'hover:bg-bone focus-visible:border-primary',
           open && 'border-primary bg-bone',
+          fullWidth ? 'w-full' : 'min-w-[10.75rem]',
         )}
       >
         <LocaleFlag locale={locale} className="size-[22px] rounded-[5px]" />
@@ -69,7 +79,12 @@ export function LocaleSwitcher() {
           id={listId}
           role="listbox"
           aria-label={t.language.label}
-          className="absolute right-0 top-[calc(100%+8px)] z-[80] min-w-[12.5rem] overflow-hidden rounded-[16px] border border-hairline bg-card py-1.5 shadow-phone"
+          className={cn(
+            'absolute z-[80] overflow-hidden rounded-[16px] border border-hairline bg-card py-1.5 shadow-phone',
+            fullWidth
+              ? 'inset-x-0 top-[calc(100%+8px)]'
+              : 'right-0 top-[calc(100%+8px)] min-w-[12.5rem]',
+          )}
         >
           {SUPPORTED_LOCALES.map((code) => {
             const selected = code === locale;

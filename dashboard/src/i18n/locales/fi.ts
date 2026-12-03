@@ -98,12 +98,14 @@ export const fi: Messages = {
   },
   download: {
     eyebrow: 'Lataa',
-    title: 'Hanki Trackwise puhelimeesi.',
-    description:
-      'Trackwise on ilmainen Androidilla. Lataa Google Playsta. Asennuksen jälkeen lisää Trackwise Daily- tai Trackwise Workout -widget aloitusnäytön widget-valitsimesta. iOS tulee myöhemmin.',
+    title: 'Hanki Trackwise',
+    description: 'Skannaa ladataksesi Trackwise Androidille.',
+    detail:
+      'Ilmainen Google Playssa. Asennuksen jälkeen lisää Trackwise Daily- tai Trackwise Workout -widget aloitusnäytön widget-valitsimesta. iOS tulee myöhemmin.',
     comingSoon: 'Tulossa pian',
-    qrPlaceholder: 'QR-paikkamerkki',
-    qrHint: 'Asenna Google Play -painikkeesta. Skannaa-ladataksesi-QR voidaan lisätä myöhemmin.',
+    qrTitle: 'Päiväsi Androidilla',
+    qrHint: 'Ruokapäiväkirja, treenit, tavoitteet ja aloitusnäytön widgetit — ilmainen Google Playssa.',
+    qrLabel: 'Skannaa ladataksesi',
   },
   footer: {
     blurb:
