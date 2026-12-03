@@ -1,10 +1,10 @@
-import { AppShowcaseSection } from '@/components/sections/app-showcase';
 import { DownloadSection } from '@/components/sections/download-section';
 import { FaqSection } from '@/components/sections/faq-section';
 import { FeatureShowcaseSection } from '@/components/sections/feature-showcase';
 import { HeroSection } from '@/components/sections/hero';
 import { HowItWorksSection } from '@/components/sections/how-it-works';
 import { ProductIntroSection } from '@/components/sections/product-intro';
+import { WidgetsSection } from '@/components/sections/widgets-section';
 import { createPageMetadata } from '@/lib/seo';
 
 export const metadata = createPageMetadata({
@@ -21,7 +21,7 @@ export default function HomePage() {
       <ProductIntroSection />
       <FeatureShowcaseSection />
       <HowItWorksSection />
-      <AppShowcaseSection />
+      <WidgetsSection />
       <FaqSection />
       <DownloadSection />
     </>

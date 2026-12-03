@@ -55,12 +55,31 @@ export const en: Messages = {
     fullList: 'Full feature list',
     nutritionEyebrow: 'Food & nutrition',
     nutritionTitle: 'A diary that balances meals, macros, and your day.',
+    nutritionBody:
+      'Log real meals against your targets — calories and macros stay visible as the day unfolds.',
+    nutritionPoints: [
+      'Breakfast, lunch, dinner, and snacks on any calendar day',
+      'Calories, protein, carbs, and fat vs your daily goal',
+      'Search the catalog, re-log recent foods, or add custom entries',
+    ],
     scanEyebrow: 'Food scanning',
     scanTitle: 'Scan a barcode. Confirm. Log it.',
     scanBody:
       'The Scan tab uses your camera for product barcodes (EAN/UPC). Trackwise looks up products via Open Food Facts, then you confirm serving, meal, and date. No AI meal recognition or label OCR — honest barcode lookup.',
+    scanPoints: [
+      'Camera scan for EAN/UPC product barcodes',
+      'Open Food Facts lookup before anything is logged',
+      'Confirm serving, meal, and date yourself — no silent adds',
+    ],
     workoutEyebrow: 'Workout tracking',
     workoutTitle: 'Library, templates, and sessions you can finish.',
+    workoutBody:
+      'Start quick or from a template, log sets as you train, and keep a history you can repeat.',
+    workoutPoints: [
+      'Exercise library plus system and personal templates',
+      'Live sessions with sets, reps, weight, and rest',
+      'Estimated burn and a history you can reopen anytime',
+    ],
     goalsEyebrow: 'Personal goals',
     goalsTitle: 'Lose, maintain, or gain — with editable targets.',
     goalsBody:
@@ -85,11 +104,22 @@ export const en: Messages = {
     step3Body:
       'Check daily diary balance, diary statistics, and Progress trends for nutrition, workouts, and body measurements over 7, 30, or 90 days.',
   },
-  showcase: {
-    eyebrow: 'App showcase',
-    title: 'See what Trackwise looks like.',
+  widgets: {
+    eyebrow: 'Android widgets',
+    title: 'Today’s numbers, without opening the app.',
     description:
-      'Real screens from the mobile app — diary, scan, workouts, and progress — in consistent device frames.',
+      'Pin Trackwise Daily or Trackwise Workout on your home screen. Tap either widget to jump straight back into the app.',
+    dailyTitle: 'Trackwise Daily',
+    dailyBody: 'Calories remaining plus carbs, protein, fat, and water — eaten vs target at a glance.',
+    workoutTitle: 'Trackwise Workout',
+    workoutBody: 'See today’s planned session or the workout you already finished from the home screen.',
+    howTitle: 'How to add them',
+    howSteps: [
+      'Install from Google Play and sign in',
+      'Open Trackwise once so today can sync',
+      'Long-press home → Widgets → Trackwise',
+    ],
+    cta: 'Get the app',
   },
   faq: {
     eyebrow: 'FAQ',

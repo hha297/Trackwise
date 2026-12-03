@@ -55,12 +55,31 @@ export const sv: Messages = {
     fullList: 'Fullständig funktionslista',
     nutritionEyebrow: 'Mat & nutrition',
     nutritionTitle: 'En dagbok som balanserar måltider, makron och din dag.',
+    nutritionBody:
+      'Logga riktiga måltider mot dina mål — kalorier och makron syns tydligt under dagen.',
+    nutritionPoints: [
+      'Frukost, lunch, middag och snacks på valfri kalenderdag',
+      'Kalorier, protein, kolhydrater och fett vs dagsmål',
+      'Sök i katalogen, logga om senaste eller lägg till egna',
+    ],
     scanEyebrow: 'Matskanning',
     scanTitle: 'Skanna en streckkod. Bekräfta. Logga.',
     scanBody:
       'Fliken Skanna använder kameran för produktstreckkoder (EAN/UPC). Trackwise hämtar via Open Food Facts, sedan bekräftar du portion, måltid och datum. Ingen AI-måltidsigenkänning eller OCR.',
+    scanPoints: [
+      'Kameraskanning av EAN/UPC-produktstreckkoder',
+      'Open Food Facts-uppslag innan något loggas',
+      'Bekräfta portion, måltid och datum själv — inga tysta tillägg',
+    ],
     workoutEyebrow: 'Träningsspårning',
     workoutTitle: 'Bibliotek, mallar och pass du kan avsluta.',
+    workoutBody:
+      'Starta snabbt eller från en mall, logga set under passet och behåll en historik du kan upprepa.',
+    workoutPoints: [
+      'Övningsbibliotek plus system- och personliga mallar',
+      'Livepass med set, reps, vikt och vila',
+      'Uppskattad förbränning och historik du kan öppna när som helst',
+    ],
     goalsEyebrow: 'Personliga mål',
     goalsTitle: 'Minska, behåll eller öka — med redigerbara mål.',
     goalsBody:
@@ -85,11 +104,22 @@ export const sv: Messages = {
     step3Body:
       'Kolla daglig balans, statistik och progresstrender för nutrition, träning och mätningar över 7, 30 eller 90 dagar.',
   },
-  showcase: {
-    eyebrow: 'App-showcase',
-    title: 'Så ser Trackwise ut.',
+  widgets: {
+    eyebrow: 'Android-widgetar',
+    title: 'Dagens siffror utan att öppna appen.',
     description:
-      'Riktiga skärmar från mobilappen — dagbok, skanning, träning och progress — i konsekventa enhetsramar.',
+      'Fäst Trackwise Daily eller Trackwise Workout på hemskärmen. Tryck på en widget för att hoppa rakt in i appen.',
+    dailyTitle: 'Trackwise Daily',
+    dailyBody: 'Kvarvarande kalorier plus kolhydrater, protein, fett och vatten — ätet vs mål i en blick.',
+    workoutTitle: 'Trackwise Workout',
+    workoutBody: 'Se dagens planerade pass eller träningspasset du redan gjort från hemskärmen.',
+    howTitle: 'Så lägger du till dem',
+    howSteps: [
+      'Installera från Google Play och logga in',
+      'Öppna Trackwise en gång så dagen kan synkas',
+      'Långtryck hemskärm → Widgetar → Trackwise',
+    ],
+    cta: 'Hämta appen',
   },
   faq: {
     eyebrow: 'Vanliga frågor',

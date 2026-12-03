@@ -67,11 +67,16 @@ export type Messages = {
     fullList: string;
     nutritionEyebrow: string;
     nutritionTitle: string;
+    nutritionBody: string;
+    nutritionPoints: [string, string, string];
     scanEyebrow: string;
     scanTitle: string;
     scanBody: string;
+    scanPoints: [string, string, string];
     workoutEyebrow: string;
     workoutTitle: string;
+    workoutBody: string;
+    workoutPoints: [string, string, string];
     goalsEyebrow: string;
     goalsTitle: string;
     goalsBody: string;
@@ -90,10 +95,17 @@ export type Messages = {
     step3Title: string;
     step3Body: string;
   };
-  showcase: {
+  widgets: {
     eyebrow: string;
     title: string;
     description: string;
+    dailyTitle: string;
+    dailyBody: string;
+    workoutTitle: string;
+    workoutBody: string;
+    howTitle: string;
+    howSteps: [string, string, string];
+    cta: string;
   };
   faq: {
     eyebrow: string;

@@ -63,7 +63,7 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  'rounded-full px-3.5 py-2 text-sm font-semibold text-body transition-colors hover:bg-bone hover:text-ink',
+                  'rounded-full px-3.5 py-2 text-base font-semibold leading-none text-body transition-colors hover:bg-bone hover:text-ink',
                   pathname === item.href && 'bg-bone text-ink',
                 )}
               >
@@ -102,7 +102,7 @@ export function SiteHeader() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="rounded-[12px] px-3 py-3 text-base font-semibold text-ink hover:bg-bone"
+                className="rounded-[12px] px-3 py-3.5 text-lg font-semibold text-ink hover:bg-bone"
                 onClick={() => setOpen(false)}
               >
                 {item.label}
@@ -113,10 +113,10 @@ export function SiteHeader() {
             </Button>
 
             <div className="mt-4 space-y-4 border-t border-hairline pt-4">
-              <div className="flex items-center justify-between gap-3 rounded-[12px] px-3 py-2">
+              <div className="flex items-center justify-between gap-3 rounded-[12px] px-3 py-2.5">
                 <div>
-                  <p className="text-sm font-semibold text-ink">{t.theme.toggle}</p>
-                  <p className="text-xs text-mute">
+                  <p className="text-base font-semibold text-ink">{t.theme.toggle}</p>
+                  <p className="text-sm text-mute">
                     {t.theme.light} / {t.theme.dark}
                   </p>
                 </div>
@@ -124,8 +124,8 @@ export function SiteHeader() {
               </div>
 
               <div className="px-3">
-                <p className="mb-2 text-sm font-semibold text-ink">{t.language.label}</p>
-                <LocaleSwitcher fullWidth />
+                <p className="mb-2.5 text-base font-semibold text-ink">{t.language.label}</p>
+                <LocaleSwitcher fullWidth presentation="modal" />
               </div>
             </div>
           </nav>

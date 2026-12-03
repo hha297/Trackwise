@@ -54,12 +54,31 @@ export const vi: Messages = {
     fullList: 'Danh sách đầy đủ',
     nutritionEyebrow: 'Thực phẩm & dinh dưỡng',
     nutritionTitle: 'Nhật ký cân bằng bữa ăn, macro và ngày của bạn.',
+    nutritionBody:
+      'Ghi bữa ăn thật so với mục tiêu — calo và macro luôn hiện rõ trong ngày.',
+    nutritionPoints: [
+      'Sáng, trưa, tối và snack theo từng ngày lịch',
+      'Calo, đạm, carb và béo so với mục tiêu ngày',
+      'Tìm catalog, ghi lại món gần đây hoặc thêm món tùy chỉnh',
+    ],
     scanEyebrow: 'Quét thực phẩm',
     scanTitle: 'Quét mã vạch. Xác nhận. Ghi lại.',
     scanBody:
       'Tab Scan dùng camera cho mã vạch sản phẩm (EAN/UPC). Trackwise tra cứu qua Open Food Facts, rồi bạn xác nhận khẩu phần, bữa và ngày. Không nhận diện bữa ăn bằng AI hay OCR nhãn.',
+    scanPoints: [
+      'Quét camera mã vạch sản phẩm EAN/UPC',
+      'Tra cứu Open Food Facts trước khi ghi nhật ký',
+      'Tự xác nhận khẩu phần, bữa và ngày — không tự thêm âm thầm',
+    ],
     workoutEyebrow: 'Theo dõi tập luyện',
     workoutTitle: 'Thư viện, mẫu và buổi tập bạn có thể hoàn thành.',
+    workoutBody:
+      'Bắt đầu nhanh hoặc từ mẫu, ghi set khi tập, và giữ lịch sử để tập lại.',
+    workoutPoints: [
+      'Thư viện bài tập kèm mẫu hệ thống và cá nhân',
+      'Buổi tập trực tiếp với set, rep, tạ và nghỉ',
+      'Ước tính đốt calo và lịch sử mở lại bất cứ lúc nào',
+    ],
     goalsEyebrow: 'Mục tiêu cá nhân',
     goalsTitle: 'Giảm, duy trì hoặc tăng — với mục tiêu chỉnh được.',
     goalsBody:
@@ -84,11 +103,22 @@ export const vi: Messages = {
     step3Body:
       'Xem cân bằng nhật ký, thống kê và xu hướng Progress cho dinh dưỡng, tập luyện và số đo trong 7, 30 hoặc 90 ngày.',
   },
-  showcase: {
-    eyebrow: 'Trình diễn ứng dụng',
-    title: 'Trackwise trông như thế nào.',
+  widgets: {
+    eyebrow: 'Widget Android',
+    title: 'Số liệu hôm nay, không cần mở app.',
     description:
-      'Màn hình thật từ app — nhật ký, quét, tập luyện và tiến độ — trong khung máy thống nhất.',
+      'Ghim Trackwise Daily hoặc Trackwise Workout lên màn hình chính. Chạm widget để nhảy thẳng vào app.',
+    dailyTitle: 'Trackwise Daily',
+    dailyBody: 'Calo còn lại kèm carb, đạm, béo và nước — đã ăn so với mục tiêu trong một nhìn.',
+    workoutTitle: 'Trackwise Workout',
+    workoutBody: 'Xem buổi tập kế hoạch hôm nay hoặc buổi đã xong ngay từ màn hình chính.',
+    howTitle: 'Cách thêm widget',
+    howSteps: [
+      'Cài từ Google Play và đăng nhập',
+      'Mở Trackwise một lần để đồng bộ hôm nay',
+      'Giữ màn hình chính → Widgets → Trackwise',
+    ],
+    cta: 'Tải ứng dụng',
   },
   faq: {
     eyebrow: 'Câu hỏi thường gặp',

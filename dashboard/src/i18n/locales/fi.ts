@@ -55,12 +55,31 @@ export const fi: Messages = {
     fullList: 'Koko ominaisuuslista',
     nutritionEyebrow: 'Ruoka ja ravinto',
     nutritionTitle: 'Päiväkirja, joka tasapainottaa ateriat, makrot ja päiväsi.',
+    nutritionBody:
+      'Kirjaa oikeat ateriat tavoitteitasi vasten — kalorit ja makrot pysyvät näkyvissä päivän mittaan.',
+    nutritionPoints: [
+      'Aamiainen, lounas, päivällinen ja välipalat millä tahansa päivällä',
+      'Kalorit, proteiini, hiilarit ja rasva vs päivän tavoite',
+      'Hae katalogista, kirjaa uudelleen viimeaikaisia tai lisää omia',
+    ],
     scanEyebrow: 'Ruuan skannaus',
     scanTitle: 'Skannaa viivakoodi. Vahvista. Kirjaa.',
     scanBody:
       'Skannaus-välilehti käyttää kameraa tuoteviivakoodeihin (EAN/UPC). Trackwise hakee tuotteen Open Food Factsista, sitten vahvistat annoksen, aterian ja päivän. Ei tekoälyateriantunnistusta eikä OCR:ää.',
+    scanPoints: [
+      'Kameraskannaus EAN/UPC-tuoteviivakoodeille',
+      'Open Food Facts -haku ennen kirjausta',
+      'Vahvista annos, ateria ja päivä itse — ei hiljaista lisäystä',
+    ],
     workoutEyebrow: 'Treeniseuranta',
     workoutTitle: 'Kirjasto, mallit ja sessiot, jotka voit viedä loppuun.',
+    workoutBody:
+      'Aloita nopeasti tai mallista, kirjaa setit treenin aikana ja pidä historia toistettavana.',
+    workoutPoints: [
+      'Liikekirjasto sekä järjestelmä- ja omat mallit',
+      'Live-sessiot seteillä, toistoilla, painolla ja tauoilla',
+      'Arvioitu kulutus ja historia, jonka voit avata milloin tahansa',
+    ],
     goalsEyebrow: 'Henkilökohtaiset tavoitteet',
     goalsTitle: 'Laihduta, ylläpidä tai kasvata — muokattavilla tavoitteilla.',
     goalsBody:
@@ -85,11 +104,22 @@ export const fi: Messages = {
     step3Body:
       'Tarkista päivittäinen tasapaino, tilastot ja kehitystrendit ravinnosta, treeneistä ja mittauksista 7, 30 tai 90 päivän ajalta.',
   },
-  showcase: {
-    eyebrow: 'Sovelluksen esittely',
-    title: 'Näin Trackwise näyttää.',
+  widgets: {
+    eyebrow: 'Android-widgetit',
+    title: 'Päivän luvut ilman sovelluksen avaamista.',
     description:
-      'Oikeita näkymiä mobiilisovelluksesta — päiväkirja, skannaus, treenit ja kehitys — yhtenäisissä laitekehyksissä.',
+      'Kiinnitä Trackwise Daily tai Trackwise Workout aloitusnäyttöön. Napauta widgetiä hypätäksesi suoraan sovellukseen.',
+    dailyTitle: 'Trackwise Daily',
+    dailyBody: 'Jäljellä olevat kalorit sekä hiilarit, proteiini, rasva ja vesi — syöty vs tavoite yhdellä silmäyksellä.',
+    workoutTitle: 'Trackwise Workout',
+    workoutBody: 'Näe tämän päivän suunniteltu sessio tai jo tehty treeni aloitusnäytöltä.',
+    howTitle: 'Näin lisäät ne',
+    howSteps: [
+      'Asenna Google Playsta ja kirjaudu sisään',
+      'Avaa Trackwise kerran, jotta päivä synkronoituu',
+      'Paina pitkään aloitusnäyttöä → Widgetit → Trackwise',
+    ],
+    cta: 'Hanki sovellus',
   },
   faq: {
     eyebrow: 'UKK',

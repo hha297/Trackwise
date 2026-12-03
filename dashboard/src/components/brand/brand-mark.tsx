@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 
 const sizes = {
-  sm: { logo: 28, text: 'text-xl', gap: 'gap-2' },
+  sm: { logo: 30, text: 'text-[1.375rem]', gap: 'gap-2' },
   md: { logo: 36, text: 'text-2xl', gap: 'gap-2.5' },
   lg: { logo: 48, text: 'text-4xl', gap: 'gap-3' },
 } as const;
@@ -24,12 +24,14 @@ export function BrandMark({ size = 'md', href = '/', className }: BrandMarkProps
         alt=""
         width={dims.logo}
         height={dims.logo}
-        className="shrink-0"
+        className="block shrink-0 object-contain"
         priority={size !== 'sm'}
       />
       <span
         className={cn(
           'font-display font-extrabold leading-none tracking-tight text-ink',
+          // Optical center: display fonts sit slightly high against square marks.
+          'translate-y-[0.5px]',
           dims.text,
         )}
       >
@@ -43,7 +45,11 @@ export function BrandMark({ size = 'md', href = '/', className }: BrandMarkProps
   }
 
   return (
-    <Link href={href} className="inline-flex rounded-md" aria-label="Trackwise home">
+    <Link
+      href={href}
+      className="inline-flex items-center rounded-md"
+      aria-label="Trackwise home"
+    >
       {content}
     </Link>
   );
